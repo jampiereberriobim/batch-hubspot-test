@@ -35,6 +35,8 @@ class ContactRecord:
     accepted_legal_terms: int
     accepted_terms_and_conditions: int
     last_login_date: Optional[date]
+    user_level: Optional[str]
+    accumulated_points: int
 
     def __post_init__(self):
         errors = []
