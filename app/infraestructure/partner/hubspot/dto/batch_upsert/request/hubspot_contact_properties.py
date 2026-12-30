@@ -32,6 +32,8 @@ class HubspotContactProperties:
     accepted_legal_terms: Optional[int]
     accepted_terms_and_conditions: Optional[int]
     last_login_date: Optional[str]
+    user_level: Optional[str]
+    accumulated_points: Optional[int]
 
     def to_dict(self) -> dict:
         return {k: v for k, v in {
@@ -63,4 +65,6 @@ class HubspotContactProperties:
             "accepted_legal_terms":          self.accepted_legal_terms,
             "accepted_terms_and_conditions": self.accepted_terms_and_conditions,
             "last_login_date":               self.last_login_date,
+            "user_level":                    self.user_level,
+            "accumulated_points":            self.accumulated_points,
         }.items() if v is not None}
