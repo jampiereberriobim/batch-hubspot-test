@@ -38,5 +38,7 @@ class ContactRecordMapper:
                 accepted_legal_terms=record.accepted_legal_terms,
                 accepted_terms_and_conditions=record.accepted_terms_and_conditions,
                 last_login_date=str(record.last_login_date) if record.last_login_date else None,
+                user_level=record.user_level,
+                accumulated_points=record.accumulated_points,
             ),
         )
