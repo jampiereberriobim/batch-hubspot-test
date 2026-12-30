@@ -36,6 +36,8 @@ class GoldenRecordMapper:
             accepted_legal_terms=self._int(row.get("accepted_legal_terms")),
             accepted_terms_and_conditions=self._int(row.get("accepted_terms_and_conditions")),
             last_login_date=self._to_date(row.get("last_login_date")),
+            user_level=self._str(row.get("user_level")),
+            accumulated_points=self._int(row.get("accumulated_points")),
         )
 
     def _str(self, val) -> Optional[str]:
