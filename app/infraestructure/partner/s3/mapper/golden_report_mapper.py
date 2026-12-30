@@ -40,6 +40,8 @@ class GoldenReportMapper:
                 accepted_legal_terms=record.accepted_legal_terms,
                 accepted_terms_and_conditions=record.accepted_terms_and_conditions,
                 last_login_date=record.last_login_date,
+                user_level=record.user_level,
+                accumulated_points=record.accumulated_points,
             )
         except GoldenReportValidationException as e:
             logger.warning(f"Validation failed for record hash_id={record.hash_id}: {e}")
